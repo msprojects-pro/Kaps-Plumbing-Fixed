@@ -1,0 +1,6 @@
+{
+  "name": "KAPS Plumbing & Heating",
+  "description": "Professional plumbing and heating services in Leicester, UK. Specialising in boiler installations, central heating systems, gas appliance repairs, and emergency plumbing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
